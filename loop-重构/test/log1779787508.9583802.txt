@@ -1,0 +1,23 @@
+2026-05-26 17:25:08,958 - INFO - [MainThread] - Log file will be saved to: C:/Users/86178/Desktop/loop-重构/test\log1779787508.9583802.txt
+2026-05-26 17:25:08,959 - INFO - [MainThread] - Logger configured. File logger will capture DEBUG level and above. GUI will show INFO and above.
+2026-05-26 17:25:08,959 - INFO - [MainThread] - Working directory changed to: C:\Users\86178\Desktop\loop-重构\test
+2026-05-26 17:25:11,296 - INFO - [MainThread] - Initializing KBIO API with EClib: D:/Software/EC-Lab Development Package/EC-Lab Development Package/EClib64.dll
+2026-05-26 17:25:11,374 - INFO - [MainThread] - > EcLib version: 6.4.0.0
+2026-05-26 17:25:11,375 - INFO - [MainThread] - 
+# Connecting to instrument (USB index 0)...
+2026-05-26 17:25:11,612 - INFO - [MainThread] - > Connected to: SP50E (ID: 1)
+2026-05-26 17:25:11,612 - INFO - [MainThread] - > Plugged channels: [1]
+2026-05-26 17:25:11,612 - INFO - [MainThread] - 
+# Loading Kernel Firmware for all plugged channels: [1]...
+2026-05-26 17:25:11,613 - INFO - [MainThread] - > Loading firmware on channels: [1]
+2026-05-26 17:25:16,818 - INFO - [MainThread] - > Kernel firmware loaded successfully on all required channels.
+2026-05-26 17:25:38,856 - INFO - [MainThread] - Set capacity for Channel 1 to 70.0 mAh.
+2026-05-26 17:26:21,219 - INFO - [Channel-1] -   CH1 - Technique loaded for scan (Default Charge Cycle 1).
+2026-05-26 17:26:21,281 - INFO - [Channel-1] -   CH1 - Scan started.
+2026-05-26 17:26:43,804 - INFO - [Channel-1] - GEIS Voltage cutoff met (4.2000V >= 4.2V). Stopping scan.
+2026-05-26 17:27:28,217 - INFO - [Channel-1] -   CH1 - Technique loaded for scan (Default Discharge Cycle 1).
+2026-05-26 17:27:28,274 - INFO - [Channel-1] -   CH1 - Scan started.
+2026-05-26 17:29:21,672 - INFO - [MainThread] - Sending stop signal to Channel 1 controller...
+2026-05-26 17:29:21,821 - INFO - [Channel-1] -   CH1 - Scan completed normally (instrument reported STOP).
+2026-05-26 17:29:41,771 - INFO - [MainThread] - Disconnecting from instrument...
+2026-05-26 17:29:42,085 - INFO - [MainThread] - Successfully disconnected.
